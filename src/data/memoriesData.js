@@ -65,15 +65,6 @@ export const MEMORIES = [
     rotation: 1.7,
   },
   {
-    id: 'mem-07',
-    image: '/images/memory-07.jpeg',
-    caption: 'Good company, easy conversations.',
-    title: 'Unhurried Hours',
-    note: 'The kind of day where time slows down in the best possible way.',
-    category: 'Hangouts',
-    rotation: -2.6,
-  },
-  {
     id: 'mem-08',
     image: '/images/memory-08.jpeg',
     caption: 'Caught right in the middle of a laugh.',
