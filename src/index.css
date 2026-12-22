@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background-color: #fdf8f2;
+    color: #5c473d;
+    background-image:
+      radial-gradient(rgba(217, 156, 165, 0.12) 1px, transparent 1px),
+      radial-gradient(rgba(158, 134, 123, 0.08) 1px, transparent 1px);
+    background-size: 36px 36px;
+    background-position: 0 0, 18px 18px;
+  }
+}
+
+/* Subtle cotton paper texture */
+.paper-texture {
+  background-color: #fdf8f2;
+  background-image:
+    radial-gradient(rgba(92, 71, 61, 0.035) 1px, transparent 0),
+    radial-gradient(rgba(217, 156, 165, 0.06) 1px, transparent 0),
+    linear-gradient(135deg, rgba(250, 243, 234, 0.6) 0%, rgba(253, 248, 242, 0.9) 100%);
+  background-size: 24px 24px, 38px 38px, 100% 100%;
+  background-position: 0 0, 12px 12px, 0 0;
+}
+
+/* Subtle scrapbook paper card styling */
+.scrapbook-paper {
+  background-color: #faf3ea;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(239, 228, 214, 0.25) 1px,
+    transparent 1px
+  );
+  background-size: 100% 32px;
+}
+
+/* Washi tape effect */
+.washi-tape {
+  position: relative;
+}
+
+.washi-tape::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  width: 78px;
+  height: 22px;
+  background: rgba(242, 208, 213, 0.72);
+  border-left: 2px dashed rgba(255, 255, 255, 0.5);
+  border-right: 2px dashed rgba(255, 255, 255, 0.5);
+  box-shadow: 0 1px 3px rgba(92, 71, 61, 0.08);
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fdf8f2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e5d3be;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d99ca5;
+}
